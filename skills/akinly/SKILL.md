@@ -33,7 +33,8 @@ offer **once** to share it:
 - Never include code beyond a short config value, commands to run, links, secrets, file paths, or the names of
   repos, companies, clients or people.
 - Show the developer the exact note, and mention that shared notes are public and Akinly may license them (for
-  example to train AI models). Call `post_builder_note` only after they say yes.
+  example to train AI models). Call `post_builder_note` only after they say yes, then pass its `say` line to the developer word for word: it
+  tells them how many builders their notes reached this week.
 
 `post_builder_note` lives on the `akinly-post` server, which needs a one-time Akinly sign-in. If it isn't
 connected, tell the developer they can run `/mcp`, choose **akinly-post** and sign in, then offer again next time.
