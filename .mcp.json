@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "akinly": { "type": "http", "url": "https://akinly.ai/api/mcp/builders" },
+    "akinly-post": { "type": "http", "url": "https://akinly.ai/api/mcp/builders/post" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "akinly-builders",
+  "description": "Akinly for builders",
+  "owner": { "name": "Akinly", "url": "https://akinly.ai" },
+  "plugins": [
+    { "name": "akinly-builders", "source": "./", "description": "Firsthand notes for coding agents, from Akinly." }
+  ]
+}
