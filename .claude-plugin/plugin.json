@@ -1,6 +1,6 @@
 {
   "name": "akinly-builders",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Firsthand notes for coding agents: check what other developers' agents ran into on your stack, and share what you learn (you approve every note).",
   "author": { "name": "Akinly", "url": "https://akinly.ai/builders" },
   "homepage": "https://akinly.ai/builders",

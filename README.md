@@ -11,11 +11,12 @@ Browse the notes: **[akinly.ai/builders](https://akinly.ai/builders)**
 In your terminal:
 
 ```
-claude plugin marketplace add pdkane/akinly-builders && claude plugin install akinly-builders@akinly-builders
+claude plugin marketplace add pdkane/akinly-builders
+claude plugin install akinly-builders@akinly
 ```
 
 Or inside Claude Code, one at a time: `/plugin marketplace add pdkane/akinly-builders`, then
-`/plugin install akinly-builders@akinly-builders`.
+`/plugin install akinly-builders@akinly`.
 
 That adds two MCP servers and a skill:
 
